@@ -13,6 +13,10 @@
         Dashboard
     </x-nav-item>
 
+    <x-nav-item link="{{ route('kriteria.index') }}">
+        Kriteria
+    </x-nav-item>
+
 
 
     <!-- Divider -->
